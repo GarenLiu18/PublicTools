@@ -1,5 +1,16 @@
 [
   {
+    "id": "cmd-1795681479915-8gi8",
+    "name": "@adventureMode",
+    "title": "以冒險模式展開演出",
+    "createdAt": "2026-11-26",
+    "summary": "冒險模式就是指可以看到3D場景的方式進行演出和對話",
+    "legend": "",
+    "params": [],
+    "rules": "",
+    "note": "如果不需要看到3D場景而是一張靜態圖，如HCG的表演，就使用@novelMode"
+  },
+  {
     "id": "cmd-1793697969086-yt7h",
     "name": "@advBG",
     "title": "冒險模式的背景圖片",
@@ -96,16 +107,16 @@
   {
     "id": "cmd-1793698112230-xy0e",
     "name": "@advChar",
-    "title": "生成冒險角色",
+    "title": "生成冒險角色立繪",
     "createdAt": "2026-11-03",
-    "summary": "在冒險模式下角色的生成",
+    "summary": "在冒險模式下角色立繪的生成",
     "legend": "",
     "params": [
       {
         "key": "name",
-        "value": "FVP_001_UI.Sad",
+        "value": "FVP_001_Adventure.Sad",
         "label": "檔案名稱",
-        "desc": "Spine表情※如果不是Spine不能加.後詞綴",
+        "desc": "Spine表情※如果不是Spine不能加.後詞綴\n檔案名稱有_Adventure就是代表在冒險模式下使用",
         "flag": false
       },
       {
@@ -124,12 +135,23 @@
       }
     ],
     "rules": "不填寫Pos的時候預設是left\n場景上只會有一個advChar\n當有第二個advChar被呼叫進來時，第一個會被隱藏起來\n已經被hide起來的角色當遇到下一個指令的時候會被強制叫出，不用特地在寫!hide，當然也可以寫!hide讓其出現\n",
+    "note": "注意這個生成是要在@adventureMode模式下才能看到"
+  },
+  {
+    "id": "cmd-1795681659179-4t8s",
+    "name": "@novelMode",
+    "title": "以小說模式展開演出",
+    "createdAt": "2026-11-26",
+    "summary": "小說模式只能看到平面的畫面，一般用在CG的表演上",
+    "legend": "",
+    "params": [],
+    "rules": "",
     "note": ""
   },
   {
     "id": "cmd-1793698509221-8gxj",
     "name": "@char",
-    "title": "生成小說角色",
+    "title": "生成小說角色立繪",
     "createdAt": "2026-11-03",
     "summary": "在小說模式下角色的生成",
     "legend": "",
@@ -150,7 +172,7 @@
       }
     ],
     "rules": "",
-    "note": ""
+    "note": "注意這個生成是要在@novelMode模式下才能看到"
   },
   {
     "id": "cmd-1793698368693-r6dc",
@@ -312,7 +334,7 @@
         "key": "dur",
         "value": "10",
         "label": "推進多久",
-        "desc": "1=1個時間區段（包含當下）",
+        "desc": "1=1個時間區段（包含當下）,不寫預設就是推進下一格",
         "flag": false
       }
     ],
@@ -417,6 +439,25 @@
         "value": "",
         "label": "參數說明",
         "desc": "不寫的話就是決定要了，加這個參數就是代表不要這個應徵者",
+        "flag": true
+      }
+    ],
+    "rules": "",
+    "note": ""
+  },
+  {
+    "id": "cmd-1794901684263-q0sf",
+    "name": "@miniGame",
+    "title": "開啟小遊戲",
+    "createdAt": "2026-11-17",
+    "summary": "主要是開啟一些小遊戲，如武道等",
+    "legend": "",
+    "params": [
+      {
+        "key": "Mudo",
+        "value": "",
+        "label": "參數說明",
+        "desc": "開啟武道小遊戲，還有Ninja和Hack",
         "flag": true
       }
     ],
