@@ -210,7 +210,7 @@
   {
     "id": "cmd-1793698687237-wski",
     "name": "@gain",
-    "title": "數值修改",
+    "title": "數值修改/道具獲得",
     "createdAt": "2026-11-03",
     "summary": "直接獲得某個數值，可以是負數",
     "legend": "",
@@ -218,15 +218,22 @@
       {
         "key": "type",
         "value": "Project",
-        "label": "範圍 Project/Attribute",
+        "label": "範圍 Project/Attribute/Item ",
         "desc": "",
         "flag": false
       },
       {
         "key": "status",
         "value": "Pe",
-        "label": "類別",
-        "desc": "",
+        "label": "類別：注意道具不能用這個",
+        "desc": "Project/Attribute用，對應專案/角色數值",
+        "flag": false
+      },
+      {
+        "key": "no",
+        "value": "3",
+        "label": "道具編號：注意專案/角色數值不能用這個",
+        "desc": "Item用，對應道具編號",
         "flag": false
       },
       {
@@ -237,7 +244,7 @@
         "flag": false
       }
     ],
-    "rules": "類別代號\n故事情節：St\n玩法樂趣：Gf\n內容含量：Ca\n畫面表現：Vp\n動作流暢：Af\n運作效能：Pe\n音樂音效：As\n付費機制：Pd\n漏洞       ：Bc\n特色系統：Fs\n色色元素：Hc\n人脈：Co\n領導力：Le\n溝通能力：Cm\n自信心：Cf\n想像力：Im\n美感：Ae\n技術力：Ts\nCEO信任度：Ce",
+    "rules": "類別代號\n故事情節：St\n玩法樂趣：Gf\n內容含量：Ca\n畫面表現：Vp\n動作流暢：Af\n運作效能：Pe\n音樂音效：As\n付費機制：Pd\n漏洞       ：Bc\n特色系統：Fs\n色色元素：Hc\n人脈：Co\n領導力：Le\n溝通能力：Cm\n自信心：Cf\n想像力：Im\n美感：Ae\n技術力：Ts\nCEO信任度：Ce\n----------\nno：道具編號",
     "note": ""
   },
   {
